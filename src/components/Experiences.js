@@ -5,9 +5,20 @@ import styles from "../styles/Experiences.module.css";
 
 const experiences = [
     {
+    title: "Officer Development Program (ODP)",
+    company: "PT Bank Mandiri Taspen",
+    date: "December 2026 - Present",
+    description: [
+      "Exploring the world of banking through the ODP journey.",
+      "Not saying goodbye to cybersecurity, just taking the scenic route.",
+      "Keeping my fingers crossed for a future in Cyber Security :') ...",
+    ],
+    image: "/logomantap.png",
+  },
+    {
     title: "Security Operations Center Analyst",
     company: "PT Teknologi Integrasi Informatika (Temika Cyber)",
-    date: "August 2026 - Present",
+    date: "August 2026 - November 2026",
     description: [
       "Monitor and analyze security events and alerts within SOC operations using platforms including CrowdStrike Falcon Next-Gen SIEM, Wazuh, other security monitoring tools.",
       "Analyze and correlate security telemetry from multiple sources, including firewalls, EDR/XDR platforms, and other security sensors, to identify potential threats and suspicious activities.",
@@ -18,7 +29,7 @@ const experiences = [
     image: "/temika.png",
   },
   {
-    title: "Endpoint Security Engineer (CISO)",
+    title: "IT Endpoint Security (CISO)",
     company: "PT. Logistik Teknologi Indonesia (INTEGRA) by Lintas Teknologi Group",
     date: "September 2025 - August 2026",
     description: [

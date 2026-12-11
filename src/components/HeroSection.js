@@ -97,7 +97,7 @@ const HeroSection = () => {
             {displayText}
           </h1>
           <p>
-            Cyber Security Analyst at Temika Cyber (PT Teknologi Integrasi Informatika)
+            Officer Development Program (ODP) Batch 12 at Bank Mandiri Taspen
           </p>
           <p style={{ fontSize: "15px", color: "#4f555fff" }}>
             Bachelor of Computer Science, Telkom University (Graduated May 2025)

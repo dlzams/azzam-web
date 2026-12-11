@@ -50,15 +50,10 @@ const About = () => {
 const shortDescription = (
   <>
     <p>
-      I am a Cyber Security Analyst at Temika Cyber, focused on Blue Team operations, security monitoring, threat detection, and incident investigation. 
-      My work involves analyzing security alerts, investigating suspicious activities, correlating events across security telemetry, 
-      and supporting incident response to help organizations identify and respond to potential threats.
+I am currently an Officer Development Program (ODP) at PT. Bank Mandiri Taspen, where I am developing my knowledge of banking operations, financial services, and business processes. Through this program, I aim to broaden my professional perspective and gain a deeper understanding of how banking institutions operate and deliver value through integrated financial services.
     </p>
     <p>
-      Previously, I worked as an Endpoint Security Engineer supporting PT Bank Negara Indonesia (Persero), Tbk., 
-      where I managed and maintained enterprise endpoint security solutions across Windows, macOS, and Linux environments. 
-      I gained hands-on experience with EDR, DLP, and NAC technologies, endpoint and server hardening, security policy enforcement, troubleshooting, and remediation.
-      This experience gave me a strong understanding of how defensive security is implemented and operated in a large enterprise environment.ments.
+      Previously, I worked as a Security Operations Center at Temika Cyber, focusing on Blue Team operations, security monitoring, threat detection, and incident investigation. Before that, I worked as an IT Endpoint Security supporting PT Bank Negara Indonesia (Persero), Tbk., where I managed enterprise endpoint security solutions across Windows, macOS, and Linux environments. My experience covered EDR, DLP, and NAC technologies, endpoint and server hardening, security policy enforcement, troubleshooting, and remediation.
     </p>
     <p>
       My technical foundation extends beyond endpoint security. I have a strong understanding of networking and security fundamentals, including TCP/IP, OSI layers, 
